@@ -19,7 +19,6 @@ export default function Home() {
         <AI />
         <ProMembership />
         <Download />
-        <Features />
       </main>
       <Footer />
     </div>

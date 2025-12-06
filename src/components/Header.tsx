@@ -2,7 +2,7 @@
 
 const Header = () => {
   return (
-    <header className='bg-[#0A0E1A]/95 backdrop-blur-md border-b border-[#1E2433]'>
+    <header className='fixed bg-[#0A0E1A]/95 backdrop-blur-md border-b border-[#1E2433] z-10 w-full'>
 
       <div className="max-w-7xl mx-auto px-8 lg:px-16 h-20 flex items-center justify-between">
         <div className='flex flex-row gap-3 items-center'>
